@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViralMax - Développe ta visibilité</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d19;color:white;font-family:Arial,sans-serif}
+header{padding:20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #263149}
+.logo{font-size:25px;font-weight:bold;color:#7c83ff}
+.logo span{color:white}
+nav a{color:#cbd1e4;text-decoration:none;margin-left:12px;font-size:13px}
+main{max-width:950px;margin:auto;padding:25px 18px}
+.hero{text-align:center;padding:55px 10px}
+.tag{color:#a6aaff;font-size:13px}
+h1{font-size:38px;line-height:1.2}
+h1 span{color:#898cff}
+p{color:#abb5ca;line-height:1.7}
+.btn{display:inline-block;background:#777bff;color:white;padding:14px 22px;border:0;border-radius:10px;text-decoration:none;font-weight:bold;cursor:pointer}
+.btn2{background:#202b43;color:white}
+.section{margin:35px 0}
+h2{font-size:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{background:#121b2d;border:1px solid #293653;padding:22px;border-radius:15px}
+.card h3{color:#a6aaff}
+.price{font-size:29px;font-weight:bold}
+input,textarea{width:100%;padding:14px;background:#080f20;color:white;border:1px solid #394968;border-radius:9px;margin:12px 0}
+.result{display:none;background:#17243b;padding:18px;border-radius:12px;margin-top:15px}
+footer{text-align:center;padding:30px;color:#8792aa;border-top:1px solid #263149}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Viral<span>Max</span> 🚀</div>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#analyse">Analyse</a>
+<a href="#offres">Tarifs</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+<div class="tag">✦ TON ASSISTANT DE CROISSANCE</div>
+<h1>Fais passer tes vidéos au <span>niveau supérieur.</span></h1>
+<p>Analyse tes vidéos, découvre des idées de contenu et améliore ta stratégie pour développer ton audience.</p>
+<a href="#analyse" class="btn">Commencer gratuitement →</a>
+</section>
+
+<section class="section">
+<h2>Tout pour développer ton audience</h2>
+<div class="grid">
+<div class="card">
+<h3>📊 Analyse TikTok</h3>
+<p>Obtiens des pistes d'amélioration pour tes vidéos.</p>
+</div>
+<div class="card">
+<h3>💡 Idées de contenu</h3>
+<p>Découvre des idées pour tes prochaines publications.</p>
+</div>
+<div class="card">
+<h3>#️⃣ Hashtags</h3>
+<p>Prépare des hashtags adaptés à ton sujet.</p>
+</div>
+<div class="card">
+<h3>✍️ Scripts IA</h3>
+<p>Prépare des scripts captivants pour tes vidéos.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="analyse">
+<h2>📊 Analyse ta vidéo</h2>
+<div class="card">
+<p>Colle le lien de ta vidéo TikTok :</p>
+<input id="video" type="url" placeholder="https://www.tiktok.com/...">
+<button class="btn" onclick="analyser()">Analyser ma vidéo</button>
+<div class="result" id="result">
+<h3>Analyse de démonstration</h3>
+<p>Ton lien a été enregistré dans cette démonstration.</p>
+<p>Conseils à vérifier :</p>
+<ul>
+<li>Attirer l'attention dès les premières secondes.</li>
+<li>Utiliser une vidéo claire et bien montée.</li>
+<li>Ajouter une description pertinente.</li>
+<li>Encourager les interactions naturellement.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="section" id="offres">
+<h2>Choisis ton abonnement</h2>
+<div class="grid">
+<div class="card">
+<h3>FREE</h3>
+<div class="price">0 FCFA</div>
+<p>Pour commencer gratuitement.</p>
+<p>✓ Accès à l'accueil</p>
+<p>✓ Découverte des fonctionnalités</p>
+<p>✓ Outils de base</p>
+<a href="#accueil" class="btn btn2">Commencer</a>
+</div>
+<div class="card">
+<h3>PRO ⭐</h3>
+<div class="price">2 500 FCFA</div>
+<p>Par mois</p>
+<p>✓ Outils avancés</p>
+<p>✓ Analyse approfondie</p>
+<p>✓ Idées et scripts</p>
+<p>✓ Assistance prioritaire</p>
+<button class="btn" onclick="alert('Les paiements Mobile Money seront connectés dans une prochaine étape.')">Choisir Pro</button>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>ViralMax</strong> © 2026<br>
+Développe ton potentiel. Construis ton audience.
+</footer>
+
+<script>
+function analyser(){
+const lien=document.getElementById('video').value.trim();
+if(!lien){
+alert('Colle d’abord le lien de ta vidéo.');
+return;
+}
+document.getElementById('result').style.display='block';
+}
+</script>
+</body>
+</html>
